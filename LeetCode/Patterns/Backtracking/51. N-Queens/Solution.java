@@ -13,12 +13,9 @@ class Solution {
     }
     void solve(int col, int n,char[][] arr,List<List<String>> parent){
         if(col == n){
-            
             List<String> list = new ArrayList<>();
             for(int i =0;i<arr[0].length;i++){
-                String s = "";
-                s = new String(arr[i]);
-                list.add(s);
+                list.add(new String(arr[i]));
             }
             parent.add(new ArrayList<>(list));
             return;
