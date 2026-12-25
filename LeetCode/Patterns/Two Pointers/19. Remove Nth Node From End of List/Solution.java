@@ -20,10 +20,7 @@ class Solution {
         }
         int target = count - n + 1;
         temp = head;
-        if(count == 1 && target == 1){
-            return null;
-        }
-        if(target > count){
+        if(count == 1 && target == 1 || target > count ){
             return null;
         }
         if(target == 1){
