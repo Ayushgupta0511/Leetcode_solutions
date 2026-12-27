@@ -20,11 +20,12 @@ class Solution {
             temp = temp.next;
         }
         temp = store;
-        if(count == 0){
+        if(count == 1){
             return null;
         }
-        if(count == 1){
-            return head;
+        if(count == 2){
+            head.next = null;
+            return temp;
         }
         while(temp != null){
             middle++;
