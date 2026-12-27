@@ -23,7 +23,7 @@ class Solution {
         if(count == 1){
             return null;
         }
-        if(count == 1){
+        if(count == 2){
             return head;
         }
         while(temp != null){
