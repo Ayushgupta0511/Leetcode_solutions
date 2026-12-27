@@ -3,7 +3,7 @@
 Track your progress on the Curated 100hrs DSA core interview preparation list.
 
 ## Progress
-- **Completed:** 11 / 238 (4.6%)
+- **Completed:** 12 / 238 (5.0%)
 
 ---
 
@@ -280,7 +280,7 @@ Track your progress on the Curated 100hrs DSA core interview preparation list.
 - [ ] Palindrome Linked List
 - [x] [Remove Nth Node From End of List](./Java/Medium/19. Remove Nth Node From End of List/)
 - [x] [Delete Node in a Linked List](./Java/Medium/Delete Node in a Linked List/)
-- [ ] Delete the Middle Node of a Linked List
+- [x] [Delete the Middle Node of a Linked List](./Java/Medium/Delete the Middle Node of a Linked List/)
 - [ ] Remove Duplicates from Sorted List
 - [ ] Remove Linked List Elements
 - [ ] Merge Two Sorted Lists
