@@ -17,10 +17,10 @@ public class Solution {
             return false;
         }
         while(temp != null){
-            st.push(temp);
             if(st.contains(temp)){
                 return true;
             }
+            st.push(temp);
             temp = temp.next;
         }
         return false;
