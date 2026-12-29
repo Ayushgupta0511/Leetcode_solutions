@@ -13,9 +13,9 @@ public class Solution {
     public boolean hasCycle(ListNode head) {
         ListNode temp = head;
         Stack<ListNode> st = new Stack<>();
-        if( head == null || head.next == null){
-            return false;
-        }
+        // if( head == null || head.next == null){
+        //     return false;
+        // }
         while(temp != null){
             if(st.contains(temp)){
                 return true;
