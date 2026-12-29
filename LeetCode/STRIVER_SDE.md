@@ -40,7 +40,7 @@ Track your progress on the Striver's SDE Sheet top interview problems.
 - [x] [Add Two Numbers](./Java/Medium/2. Add Two Numbers/)
 - [x] [Delete Node in a Linked List](./Java/Medium/Delete Node in a Linked List/)
 - [x] [Intersection of Two Linked Lists](./Java/Easy/160. Intersection of Two Linked Lists/)
-- [x] [Linked List Cycle](./Java/Easy/141. Linked List Cycle/)
+- [x] [Linked List Cycle](./Java/Easy/Linked List Cycle/)
 - [ ] Reverse Nodes in k-Group
 - [x] [Palindrome Linked List](./Java/Easy/234. Palindrome Linked List/)
 - [ ] LRU Cache
