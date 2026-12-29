@@ -12,16 +12,14 @@
 public class Solution {
     public boolean hasCycle(ListNode head) {
         ListNode temp = head;
-        Stack<ListNode> st = new Stack<>();
-        // if( head == null || head.next == null){
-        //     return false;
-        // }
-        while(temp != null){
-            if(st.contains(temp)){
+        ListNode slow = head;
+        ListNode fast = head;
+        while(fast != null && fast.next != null){
+            slow = slow.next;
+            fast = fast.next.next;
+            if(slow == fast){
                 return true;
             }
-            st.push(temp);
-            temp = temp.next;
         }
         return false;
     }
