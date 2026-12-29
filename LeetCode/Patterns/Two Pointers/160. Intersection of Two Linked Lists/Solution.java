@@ -17,15 +17,15 @@ public class Solution {
             if(moverA == null){
                 moverA = headB;
             }
-            else [
+            else {
                 moverA = moverA.next;
-            ]
+            }
             if(moverB == null){
                 moverB = headA;
             }
-            else [
+            else {
                 moverB = moverB.next;
-            ]
+            }
         }
         return moverB;
     }
