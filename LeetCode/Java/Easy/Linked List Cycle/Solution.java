@@ -13,7 +13,7 @@ public class Solution {
     public boolean hasCycle(ListNode head) {
         ListNode temp = head;
         Stack<ListNode> st = new Stack<>();
-        if(head.next == null){
+        if(head.next == null ){
             return false;
         }
         while(temp != null){
