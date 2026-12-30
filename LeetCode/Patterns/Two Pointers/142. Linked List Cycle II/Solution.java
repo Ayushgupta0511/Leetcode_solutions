@@ -9,31 +9,31 @@
  *     }
  * }
  */
-public class Solution {
-    public ListNode detectCycle(ListNode head) {
-        ListNode slow = head;
-        ListNode fast = head;
-        while(fast != null && fast.next != null){
-            slow = slow.next;
-            fast = fast.next.next;
-            if(slow == fast){
-                return slow;
-            }
-        }
-        return null;
-    }
-}
 // public class Solution {
 //     public ListNode detectCycle(ListNode head) {
-//         Stack<ListNode> st = new Stack<>();
-//         ListNode temp = head;
-//         while(temp != null){
-//             if(st.contains(temp)){
-//                 return temp;
+//         ListNode slow = head;
+//         ListNode fast = head;
+//         while(fast != null && fast.next != null){
+//             if(slow == fast){
+//                 return slow;
 //             }
-//             st.push(temp);
-//             temp = temp.next;
+//             slow = slow.next;
+//             fast = fast.next.next;
 //         }
 //         return null;
 //     }
 // }
+public class Solution {
+    public ListNode detectCycle(ListNode head) {
+        Stack<ListNode> st = new Stack<>();
+        ListNode temp = head;
+        while(temp != null){
+            if(st.contains(temp)){
+                return temp;
+            }
+            st.push(temp);
+            temp = temp.next;
+        }
+        return null;
+    }
+}
