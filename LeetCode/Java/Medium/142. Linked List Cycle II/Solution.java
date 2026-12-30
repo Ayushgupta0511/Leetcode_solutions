@@ -18,10 +18,12 @@ public class Solution {
             fast = fast.next.next;
             if(slow == fast){
                 slow = head;
+                while(slow != null){
+                    if(slow == fast){
+                        return slow;
+                    }
                 slow = slow.next;
                 fast = fast.next;
-                if(slow == fast){
-                    return slow;
                 }
             }
         }
